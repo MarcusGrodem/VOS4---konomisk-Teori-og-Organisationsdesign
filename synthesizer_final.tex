@@ -1,0 +1,701 @@
+% ============================================================
+% VØS 4 – Synthesizer: Eksamensressurs
+% Basert på godkjente notater: kap. 2, 3, 4, 5
+% Produsert: 2026-04-14
+% MERK: Kap. 1 mangler (fil ikke tilgjengelig).
+%        Kap. 6, 8–17 ikke skrevet ennå.
+%        Dette dokumentet oppdateres løpende.
+% ============================================================
+
+\documentclass[11pt, a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[norsk]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{array}
+
+\geometry{margin=2.5cm}
+
+\definecolor{s1color}{RGB}{0,102,204}
+\definecolor{s2color}{RGB}{0,153,76}
+\definecolor{s3color}{RGB}{204,0,0}
+\definecolor{warningcolor}{RGB}{180,90,0}
+
+\newcommand{\SOne}{\textcolor{s1color}{\textbf{[S1]}}}
+\newcommand{\STwo}{\textcolor{s2color}{\textbf{[S2]}}}
+\newcommand{\SThree}{\textcolor{s3color}{\textbf{[S3]}}}
+\newcommand{\TODO}{\textcolor{warningcolor}{\textbf{[MANGLER — skrives når kap. X er godkjent]}}}
+
+\title{VØS 4 – Eksamensressurs\\
+\large Brickley, Smith \& Zimmerman -- Organizational Economics\\
+\normalsize \textit{Delvis fullført: Kap. 2–5 godkjent. Kap. 1, 6, 8–17 gjenstår.}}
+\author{}
+\date{CBS, Forår 2026 — Oppdatert 2026-04-14}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+% ============================================================
+\section*{Merknad om status}
+% ============================================================
+
+Dette dokumentet er en \textbf{løpende} eksamensressurs som oppdateres etter hvert som
+nye kapitler godkjennes. Per 2026-04-14 er følgende inkludert:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lll}
+\toprule
+\textbf{Kapittel} & \textbf{Tema} & \textbf{Status} \\
+\midrule
+Kap. 1 & The Architecture of the Organization & \textcolor{warningcolor}{Mangler (fil ikke tilgjengelig)} \\
+Kap. 2 & Economists' View of Behavior & \textcolor{s2color}{Godkjent} \\
+Kap. 3 & Exchange and Markets & \textcolor{s2color}{Godkjent} \\
+Kap. 4 & Demand & \textcolor{s2color}{Godkjent} \\
+Kap. 5 & Production and Cost & \textcolor{s2color}{Godkjent} \\
+Kap. 6 & Markets, Organizations and the Role of Knowledge & \textcolor{warningcolor}{Ikke skrevet} \\
+Kap. 8 & Economics of Strategy & \textcolor{warningcolor}{Ikke skrevet} \\
+Kap. 9–12 & Organizational Architecture (S1/S2/S3) & \textcolor{warningcolor}{Ikke skrevet} \\
+Kap. 14–17 & Incentive Compensation & \textcolor{warningcolor}{Ikke skrevet} \\
+\bottomrule
+\end{tabular}
+\caption{Status per kapittel}
+\end{table}
+
+\textbf{NB:} Kap. 2–5 er \textit{bakgrunnsteori}. Fagets kjerne er kap. 8–17.
+Disposisjonstemplates for de 15 eksamensspørsmålene fullføres når alle kapitler er godkjent
+og de 15 spørsmålene er offentliggjort.
+
+\newpage
+
+% ============================================================
+\section{Kategorisert begrepsliste}
+% ============================================================
+
+\subsection{Generell atferdsteori og beslutningslære (Kap. 2)}
+
+\begin{longtable}{p{4.5cm}p{7cm}p{2cm}}
+\toprule
+\textbf{Begrep} & \textbf{Norsk forklaring} & \textbf{Søyle} \\
+\midrule
+\endhead
+Self-interest & Individer handler for å maksimere egen nytte & \SThree \\
+Marginal benefit (MB) & Tilleggsfordel ved én ekstra enhet eller handling & \SThree \\
+Marginal cost (MC) & Tilleggskostnad ved én ekstra enhet eller handling & \SThree \\
+Incremental & Den minste mulige endringen (ikke nødvendigvis én enhet) & \SThree \\
+Sunk cost & Historisk, ugjenkallelig kostnad — alltid irrelevant for valg & \SThree \\
+Opportunity cost & Verdien av det beste ikke-valgte alternativet & \SThree \\
+Explicit cost & Direkte pengemessig utlegg & \SThree \\
+Implicit cost & Alternativkostnad uten direkte pengestrøm & \SThree \\
+Indifference curve & Kurve: alle kombinasjoner av to goder med lik nytte & \SThree \\
+Budget constraint & Hva individet har råd til gitt inntekt og priser & \SThree \\
+MRS & Marginal Rate of Substitution: avkall på Y for én ekstra enhet X, lik nytte & \SThree \\
+Expected value (EV) & Vektet snitt av mulige utfall: $EV = \sum P_i V_i$ & \SThree \\
+Risk aversion & Preferanse for lavere risiko ved lik forventet verdi & \SThree \\
+Certainty equivalent & Sikkert beløp individet er indifferent med et usikkert alternativ & \SThree \\
+\bottomrule
+\caption{Begrepsliste — Kap. 2: Atferd og beslutning}
+\end{longtable}
+
+\subsection{Markeder, eiendomsrettigheter og organisasjon (Kap. 3)}
+
+\begin{longtable}{p{4.5cm}p{7cm}p{2cm}}
+\toprule
+\textbf{Begrep} & \textbf{Norsk forklaring} & \textbf{Søyle} \\
+\midrule
+\endhead
+Pareto efficiency & Allokering der ingen kan bli bedre uten at noen blir verre & \SOne \\
+Property right & Lovlig håndhevet rett til å bestemme bruk av et gode & \SOne \\
+Alienable right & Omsettelig rettighet som kan overføres & \SOne \\
+Gains from trade & Verdiskapning gjennom frivillig handel & \SOne \\
+Comparative advantage & Produser det du har lavest alternativkostnad ved & \SOne \\
+Consumer surplus & Villighet til å betale minus faktisk betalt pris & bakgr. \\
+Producer surplus & Pris mottatt minus produksjonskostnad & bakgr. \\
+Deadweight loss & Velferdstap: overskudd som ikke realiseres pga. inngrep/svikt & bakgr. \\
+Price cap & Lovlig makspris under likevekt → shortage + deadweight loss & bakgr. \\
+Minimum wage & Lovlig minimumspris på arbeid over likevekt → unemployment & bakgr. \\
+Externality & Kostnad/fordel pålagt tredjepart utenfor transaksjonen & \SOne \\
+Coase theorem & Effektive løsninger ved lave transaksjonskostnader, uavh. rettighetsfording & \SOne \\
+General knowledge & Kunnskap som overføres billig (f.eks. priser) & \SOne \\
+Specific knowledge & Kunnskap bundet til kontekst; dyr å overføre & \SOne \\
+Transaction costs & Kostnader ved markedsbruk: søk, forhandling, håndhevelse & \SOne \\
+Make-or-buy & Beslutning: produser internt (hierarki) eller kjøp i marked & \SOne \\
+Opportunism & Individers tendens til å utnytte situasjoner til eget beste & \SOne \\
+\bottomrule
+\caption{Begrepsliste — Kap. 3: Markeder og organisasjon}
+\end{longtable}
+
+\subsection{Etterspørsel (Kap. 4)}
+
+\begin{longtable}{p{4.5cm}p{7cm}p{2cm}}
+\toprule
+\textbf{Begrep} & \textbf{Norsk forklaring} & \textbf{Søyle} \\
+\midrule
+\endhead
+Demand function & $Q = f(P, P_s, I, \ldots)$ — sammenheng mellom Q og alle faktorer & bakgr. \\
+Law of demand & Negativ sammenheng mellom pris og etterspurt kvantum & bakgr. \\
+Ceteris paribus & Alt annet likt — forutsetning langs etterspørselskurven & bakgr. \\
+Price elasticity ($\eta$) & \% endring i Q per \% endring i P & \STwo \\
+Arc price elasticity & Gjennomsnittselastisitet mellom to punkter på kurven & \STwo \\
+Elastic demand & $|\eta|>1$: TR faller ved prisøkning & \STwo \\
+Inelastic demand & $|\eta|<1$: TR øker ved prisøkning & \STwo \\
+Marginal revenue (MR) & Endring i TR ved én ekstra solgt enhet; under etterspørselskurven & \STwo \\
+Cross price elasticity & Effekt av endring i pris på Y på etterspørsel av X & bakgr. \\
+Substitute goods & Krysspris-$\eta > 0$: X og Y kan erstatte hverandre & bakgr. \\
+Complementary goods & Krysspris-$\eta < 0$: X og Y brukes sammen & bakgr. \\
+Income elasticity & Effekt av inntektsendring på etterspørsel & bakgr. \\
+Normal good & $\eta_I > 0$: etterspørsel stiger med inntekt & bakgr. \\
+Inferior good & $\eta_I < 0$: etterspørsel faller med inntekt & bakgr. \\
+\bottomrule
+\caption{Begrepsliste — Kap. 4: Etterspørsel}
+\end{longtable}
+
+\subsection{Produksjon og kostnader (Kap. 5)}
+
+\begin{longtable}{p{4.5cm}p{7cm}p{2cm}}
+\toprule
+\textbf{Begrep} & \textbf{Norsk forklaring} & \textbf{Søyle} \\
+\midrule
+\endhead
+Production function & $Q = f(K,L,\ldots)$: maks output gitt inputs & bakgr. \\
+Returns to scale & Skalautbytte: effekt av å øke alle inputs proporsjonalt & bakgr. \\
+Increasing RTS & Output mer enn dobles ved dobling av alle inputs & bakgr. \\
+Decreasing RTS & Output mindre enn dobles ved dobling av alle inputs & bakgr. \\
+Marginal product (MP) & Tilleggsoutput av én ekstra inputenhet & bakgr. \\
+Diminishing MP & MP faller etter hvert som input økes (én faktor fast) & bakgr. \\
+Isoquant & Alle inputkombinasjoner med samme output & bakgr. \\
+Isocost line & Alle inputkombinasjoner med samme totalkostnad & bakgr. \\
+Fixed cost (FC) & Kostnad uavhengig av produksjonsnivå (kortsiktig) & \STwo \\
+Variable cost (VC) & Kostnad som varierer med produksjonsnivå & \STwo \\
+Marginal cost (MC) & $\partial TC/\partial Q$: kostnad ved én ekstra produksjonsenhet & \STwo \\
+Average cost (AC) & $TC/Q$: enhetskostnad & \STwo \\
+Economies of scale & AC faller ved økt volum & \SOne \\
+Economies of scope & Lavere kostnad ved samlet produksjon av to produkter & \SOne \\
+Profit maximization & $MR = MC$: optimalt produksjonsnivå & \STwo \\
+MRP & Marginal Revenue Product: $MP \times MR$ — verdi av ekstra inputenhet & \STwo \\
+\bottomrule
+\caption{Begrepsliste — Kap. 5: Produksjon og kostnader}
+\end{longtable}
+
+\subsection{\TODO\ — Kap. 1, 6, 8–17}
+
+Begrepsliste for kjernepensum (beslutningsrettigheter, prestasjonsmåling, insentivstrukturer)
+legges til etter hvert som kapitlene godkjennes.
+
+\newpage
+
+% ============================================================
+\section{Teorioversikt og sammenligning}
+% ============================================================
+
+\subsection{Atferdsmodeller: Hva driver menneskelig atferd?}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{3cm}p{3.5cm}p{3.5cm}p{3.5cm}}
+\toprule
+\textbf{Modell} & \textbf{Forutsetning} & \textbf{Styrke} & \textbf{Begrensning} \\
+\midrule
+\textbf{Øk. modell} (BSZ) & Egennytte-maks. & Presis, handlingsanvisende & Ignorerer normer/altruisme \\
+Happy-is-productive & Trivsel → produktivitet & Enkel & Kausal retning uklar \\
+Good citizen & Kommunikasjon motiverer & Human & Ikke predikerbar \\
+Product of environment & Rekrutter riktige folk & Langsiktig & Passiv ledelse \\
+Bounded rationality (Simon) & Satisficer, ikke maks. & Realistisk & Ikke handlingsanvisende \\
+\bottomrule
+\end{tabular}
+\caption{Sammenligning av atferdsmodeller}
+\end{table}
+
+\textbf{BSZ sitt valg:} Den \textit{økonomiske modellen} brukes fordi den er den mest presise
+og handlingsanvisende — \textit{endre relevante kostnader og fordeler, og atferd endres}.
+
+\subsection{Allokeringsmekanismer: Marked vs. hierarki}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{3.5cm}p{4cm}p{4cm}p{4cm}}
+\toprule
+ & \textbf{Fritt marked} & \textbf{Sentralplanlegging} & \textbf{Virksomhet (hierarki)} \\
+\midrule
+Koordinering & Priser & Myndighetsbeslutning & Autoritet/kontrakt \\
+Kunnskapsbruk & Spesifikk + generell & Kun generell & Spesifikk internalisert \\
+Effektivitet & Pareto-effektiv (ideelt) & Ineffektiv (Hayek) & Effektiv ved høye transaksjonskostn. \\
+Svakhet & Eksternaliteter, markedssvikt & Mangler spesifikk kunnskap & Byråkrati, agentkostnader \\
+Når brukes? & Standardvarer, mange kjøpere/selgere & Offentlige goder & Høye transaksjonskostnader \\
+\bottomrule
+\end{tabular}
+\caption{Marked vs. sentralplanlegging vs. hierarki}
+\end{table}
+
+\subsection{Kostnadsbegreper: Hva er relevant for beslutninger?}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{3.5cm}p{3.5cm}p{4cm}p{3.5cm}}
+\toprule
+\textbf{Kostnad} & \textbf{Relevant for valg?} & \textbf{Hvorfor / Hvorfor ikke} & \textbf{Eksempel} \\
+\midrule
+Sunk cost & \textcolor{s3color}{\textbf{Nei}} & Historisk og ugjenkallelig & Glemt konsertbillett \\
+Opportunity cost & \textcolor{s2color}{\textbf{Ja}} & Beste alternativ gir opp & Gründerens «tapte» lønn \\
+Fixed cost (kortsiktig) & \textbf{Delvis} & Relevant for nedleggingsbeslutning & Leie, avskrivninger \\
+Variable cost & \textcolor{s2color}{\textbf{Ja}} & Endres med valget & Råvarer, overtid \\
+Marginal cost & \textcolor{s2color}{\textbf{Ja}} & Nøkkel for $MR=MC$ & Kostnad ved én ekstra enhet \\
+\bottomrule
+\end{tabular}
+\caption{Kostnader og beslutningsrelevans}
+\end{table}
+
+\newpage
+
+% ============================================================
+\section{Tre-søyler-kart}
+% ============================================================
+
+Fagets referanseramme kretser rundt tre problemstillinger. Her er alle begreper fra
+kap. 2–5 organisert:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{4.5cm}p{4.5cm}p{4.5cm}}
+\toprule
+\textcolor{s1color}{\textbf{S1 — Beslutningsrettigheter}} &
+\textcolor{s2color}{\textbf{S2 — Prestasjonsmåling}} &
+\textcolor{s3color}{\textbf{S3 — Insentivstrukturer}} \\
+\midrule
+Property rights & Marginal cost (MC) & Self-interest / egennytte \\
+Make-or-buy & Average cost (AC) & Marginalanalyse (MB vs MC) \\
+Transaction costs & MR = MC (profittmaks.) & Sunk costs (irrelevant) \\
+Coase theorem & Price elasticity & Opportunity costs \\
+Specific knowledge (Hayek) & MRP & Indifference curves \\
+General knowledge (Hayek) & Economies of scale & Budget constraint \\
+Comparative advantage & Economies of scope & Risk aversion \\
+Pareto efficiency & Demand function & Certainty equivalent \\
+Opportunism & Elasticity → TR & Insentivdesign (Wells Fargo) \\
+\midrule
+\multicolumn{3}{l}{\textbf{Grunnlag for alle tre:} Rasjonell atferd (kap. 2), markedsmekanismer (kap. 3), $MR=MC$ (kap. 5)} \\
+\bottomrule
+\end{tabular}
+\caption{Tre-søyler-kart (kap. 2–5). Kap. 1, 6, 8–17 legges til løpende.}
+\end{table}
+
+\textbf{Koblingene mellom søylene:}
+\begin{itemize}
+    \item S1 → S3: Beslutningsrettigheter tildeles til den som har \textit{spesifikk kunnskap}
+    (Hayek) — men egennytte-maksimering (S3) krever at de rette insentivene medfølger
+    \item S2 → S3: Prestasjonsmåling er forutsetning for insentivdesign — du kan bare
+    belønne det du kan måle
+    \item S1 → S2: Hvem har beslutningsrettighet bestemmer hvem som er ansvarlig og
+    dermed hvem som skal måles
+\end{itemize}
+
+\newpage
+
+% ============================================================
+\section{Case-analyse: Mærsk Power-to-X}
+% ============================================================
+
+\subsection{Case 1: Verdiskaping — relevante teorier (kap. 2–5)}
+
+\textbf{Situasjon:} Mærsk skal CO$_2$-nøytralisere innen 2050. Direktøren må velge
+strategisk retning, håndtere nøkkelmedarbeidere (Egon og Benny) og vurdere eksternt
+PtX-partnerskap.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{4cm}p{4.5cm}p{5cm}}
+\toprule
+\textbf{Problemstilling} & \textbf{Relevant teori} & \textbf{Analyse} \\
+\midrule
+Egon vs. Benny: hvem er mest verdifull? &
+Specific knowledge (Hayek, kap. 3) \SOne &
+Begge besitter uerstattelig spesifikk kunnskap. Egon: driftsoperasjonell. Benny: PtX-nettverk og cleantech. Ikke-overførbar til ny ansatt uten stor kostnad. \\
+\addlinespace
+Delta i stort PtX-partnerskap? &
+Make-or-buy (kap. 3) \SOne\ + Comparative advantage (kap. 3) \SOne &
+Fordel: lave kostnader (100.000 kr/år), spredning av risiko, unngår lock-in. Ulempe: konkurrenter deltar — verdifull PtX-kunnskap deles. Mærsk mister komparativt fortrinn hvis alle har samme kunnskap. \\
+\addlinespace
+``Future Technologies''-tilbud (erstatte Benny)? &
+Transaction costs (kap. 3) \SOne\ + Opportunity cost (kap. 2) \SThree &
+Ukjent selskap = høye søke- og håndhevelseskostnader. Opportunismerisiko (Williamson). Implisitt kostnad: tapet av Bennys nettverksverdi og lojalitet. \\
+\addlinespace
+Bennys og Egons lønn fremover? &
+Opportunity cost / supply-demand (kap. 3--4) \STwo &
+Bennys alternativverdi stiger (knapp ressurs i markedet). Egon nær pensjon — alternativverdi faller. Lønnen bør reflektere markedets alternativpris. \\
+\bottomrule
+\end{tabular}
+\caption{Case 1 — teorikobling}
+\end{table}
+
+\subsection{Case 2: Incitamentkonflikter — relevante teorier (kap. 2–5)}
+
+\textbf{Situasjon:} Direktøren går snart av med pensjon. Skal ansette Trine (Egons
+erstatter) og Gitte (Bennys erstatter). Incitamentsproblemer mellom direktør og eiere.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{4cm}p{4.5cm}p{5cm}}
+\toprule
+\textbf{Problemstilling} & \textbf{Relevant teori} & \textbf{Analyse} \\
+\midrule
+Direktøren går av — incitamentproblem? &
+Self-interest (kap. 2) \SThree\ + Opportunity cost (kap. 2) \SThree &
+Direktør har horisontproblem: lav personlig kostnad ved dårlige langsiktige beslutninger. Egennytte → suboptimale valg for eiere. Klassisk agentproblem (\TODO\ kap. 12). \\
+\addlinespace
+Ansette Trine (ukjent kandidat)? &
+Specific knowledge (Hayek) \SOne\ + Risk aversion (kap. 2) \SThree &
+Asymmetrisk informasjon: direktøren vet ikke Trines reelle kvalitet. Risikoavers direktør kan velge «safe» kandidat som ikke truer hans legacy. \\
+\addlinespace
+Ansette Gitte (nyutdannet til PtX-rolle)? &
+Specific knowledge (Hayek) \SOne &
+Alle erfarne PtX-eksperter er rekruttert bort. Markedets «knapphet» på spesifikk kunnskap driver prisen opp (Gitte billig, men mangler erfaringsbasert specific knowledge). \\
+\addlinespace
+Hva kan eierne gjøre? &
+Transaction costs / overvåking (kap. 3) \SOne\ + \TODO\ insentivteori kap. 14--16 \SThree &
+Eierne (pensjonsfond) kan bruke overvåkingsmekanismer og insentivkontrakter (utdypes kap. 14--16). \\
+\bottomrule
+\end{tabular}
+\caption{Case 2 — teorikobling}
+\end{table}
+
+\newpage
+
+% ============================================================
+\section{Disposisjonstemplates}
+% ============================================================
+
+\textbf{NB:} De 15 offisielle eksamensspørsmålene offentliggjøres ved siste forelesning.
+Disposisjonene nedenfor er basert på de mest eksamensrelevante temaene fra kap. 2–5.
+Oppdateres med de 15 offisielle spørsmålene når disse er kjent.
+
+Hvert template er designet for å \textbf{skrives for hånd på under 15 minutter}:
+skriv kortversjon av hvert punkt, ikke full tekst.
+
+\subsection*{Disposisjon 1: Den økonomiske atferdsmodellen}
+\begin{mdframed}
+\textbf{Definer i én setning:}
+Individer er egennytte-maksimerende og reagerer på insentiver ved å sammenligne
+marginale fordeler og kostnader.
+
+\textbf{Kjerneforutsetninger:}
+\begin{itemize}[noitemsep]
+    \item Individer maksimerer egen nytte
+    \item Ressurser er knappe; valg må tas
+    \item Informasjon er kostbar og ufullstendig
+\end{itemize}
+
+\textbf{Muligheter:}
+\begin{itemize}[noitemsep]
+    \item Forklarer og predikerer atferd — presis og konsistent
+    \item Grunnlag for insentivdesign \SThree: endre MB/MC og atferd endres
+    \item Fungerer på tvers av kontekster (arbeidsmarked, marked, org.)
+\end{itemize}
+
+\textbf{Begrensninger:}
+\begin{itemize}[noitemsep]
+    \item Ignorerer sosiale normer, altruisme, rettferdighetssans
+    \item Bounded rationality (Simon): vi satisficer, ikke maksimerer
+    \item Atferdsforskning (Kahneman): systematiske avvik fra rasjonalitet
+\end{itemize}
+
+\textbf{Eksempel:} Wells Fargo-analytikere: kompensasjonsplan satte opp ``budsjettlinje''
+mellom integritet og lønn → atferd fulgte insentivene.
+
+\textbf{Søyle:} \SThree\ — Grunnlag for all insentivteori (kap. 14–17)
+
+\textbf{Kobling:} Principal-Agent (kap. 12): interessekonflikt mellom egennytte-handlende aktører
+\end{mdframed}
+
+\subsection*{Disposisjon 2: Sunk costs og opportunity costs}
+\begin{mdframed}
+\textbf{Definer i én setning:}
+Sunk costs er historiske, ugjenkallelige kostnader som er irrelevante for fremtidige
+beslutninger; opportunity costs er verdien av det beste ikke-valgte alternativet.
+
+\textbf{Kjerneforutsetninger:}
+\begin{itemize}[noitemsep]
+    \item Kun fremtidige, påvirkbare kostnader og fordeler er relevante
+    \item Ressurser har alltid alternative bruksområder (opportunity cost)
+\end{itemize}
+
+\textbf{Muligheter:}
+\begin{itemize}[noitemsep]
+    \item Hindrer sunk cost fallacy — irrasjonell binding til tidligere valg
+    \item Opportunity cost avdekker implisitte kostnader regnskapet skjuler
+    \item Grunnlag for korrekte investeringsbeslutninger og exit-analyse
+\end{itemize}
+
+\textbf{Begrensninger:}
+\begin{itemize}[noitemsep]
+    \item Psykologisk vanskelig å ignorere sunk costs (tapssensitivitet)
+    \item Opportunity cost vanskelig å estimere presist i praksis
+    \item Regnskapssystemer måler ikke implisitte kostnader
+\end{itemize}
+
+\textbf{Eksempel:} Gründer tjener 600k; alternativt 800k som ingeniør.
+Regnskapsmessig overskudd; økonomisk underskudd på 200k.
+
+\textbf{Søyle:} \SThree\ / \STwo\ — Brukes i alle beslutningsanalyser
+
+\textbf{Fallgrube:} FC $\neq$ sunk cost. FC er fremtidig og kan unngås (nedleggelse).
+Sunk cost er historisk og alltid ugjenkallelig.
+\end{mdframed}
+
+\subsection*{Disposisjon 3: Transaksjonskostnader og make-or-buy}
+\begin{mdframed}
+\textbf{Definer i én setning:}
+Transaksjonskostnader er kostnader ved markedsbruk (søk, forhandling, håndhevelse),
+og virksomheter eksisterer fordi de kan redusere disse kostnadene.
+
+\textbf{Kjerneforutsetninger:}
+\begin{itemize}[noitemsep]
+    \item Transaksjoner er ikke kostnadsfrie
+    \item Individer er opportunistiske (Williamson)
+    \item Kontrakter er ufullstendige (bounded rationality)
+\end{itemize}
+
+\textbf{Muligheter:}
+\begin{itemize}[noitemsep]
+    \item Forklarer eksistensen av virksomheter og hierarkier \SOne
+    \item Grunnlag for make-or-buy: internalisér hvis markedskostn. > internadm.kostn.
+    \item Forklarer vertikal integrasjon og outsourcing
+\end{itemize}
+
+\textbf{Begrensninger:}
+\begin{itemize}[noitemsep]
+    \item Vanskelig å måle transaksjonskostnader presist
+    \item Opportunisme-antagelsen er omdiskutert
+    \item Ignorerer maktstrukturer og institusjonelle faktorer
+\end{itemize}
+
+\textbf{Eksempel (Case 1):} Mærsk vurderer ``Future Technologies'': ukjent selskap
+= høye søke- og håndhevelseskostnader. Opportunismerisiko. Internalisering (Benny) kan
+være billigere totalt.
+
+\textbf{Søyle:} \SOne\ — Direkte kobling til beslutningsrettigheter og org.struktur
+\end{mdframed}
+
+\subsection*{Disposisjon 4: Hayek — generell vs. spesifikk kunnskap}
+\begin{mdframed}
+\textbf{Definer i én setning:}
+Generell kunnskap kan overføres billig (priser); spesifikk kunnskap er bundet til
+kontekst og dyr å overføre — desentraliser beslutninger dit den spesifikke kunnskapen er.
+
+\textbf{Kjerneforutsetninger:}
+\begin{itemize}[noitemsep]
+    \item Kunnskap er asymmetrisk fordelt i samfunnet/virksomheten
+    \item Overføring av spesifikk kunnskap er kostbar
+\end{itemize}
+
+\textbf{Muligheter:}
+\begin{itemize}[noitemsep]
+    \item Forklarer prismekanismens effektivitet (``the miracle of the price system'')
+    \item Forklarer hvorfor sentralplanlegging mislykkes
+    \item Direkte argument for desentralisering av beslutningsrettigheter \SOne
+\end{itemize}
+
+\textbf{Begrensninger:}
+\begin{itemize}[noitemsep]
+    \item Skillet generell/spesifikk er ikke alltid klart i praksis
+    \item Digitaliseringen endrer overføringskostnadene (AI, big data)
+\end{itemize}
+
+\textbf{Eksempel (Case 1):} Benny: spesifikk PtX-kunnskap og cleantech-nettverk.
+Egon: spesifikk operasjonell driftskunnskap. Begge er ``specific knowledge''.
+
+\textbf{Søyle:} \SOne\ — Grunnlag for sentralisering vs. desentralisering (kap. 9–10)
+
+\textbf{Kobling:} Direkte fortsettelse i kap. 9–11 om decision rights og org.design
+\end{mdframed}
+
+\subsection*{Disposisjon 5: Coase-teoremet}
+\begin{mdframed}
+\textbf{Definer i én setning:}
+Coase-teoremet sier at effektive løsninger på eksternalitetsproblemer oppnås gjennom
+frivillig markedshandel uavhengig av rettighetsfordeling, gitt lave transaksjonskostnader
+og klare, omsettelige eiendomsrettigheter.
+
+\textbf{Kjerneforutsetninger:}
+\begin{itemize}[noitemsep]
+    \item Klare, omsettelige eiendomsrettigheter
+    \item Lave forhandlings- og håndhevelseskostnader
+\end{itemize}
+
+\textbf{Muligheter:}
+\begin{itemize}[noitemsep]
+    \item Viser at frivillig handel kan løse eksternalitetsproblemer uten statlig inngrep
+    \item Argument for veldefinerte property rights som løsning
+\end{itemize}
+
+\textbf{Begrensninger:}
+\begin{itemize}[noitemsep]
+    \item Transaksjonskostnader er sjelden lave i praksis — teoremet holder sjelden
+    \item Med mange parter (f.eks. globale CO$_2$-utslipp) bryter forutsetningene ned
+    \item Statlig regulering kan da øke effektiviteten
+\end{itemize}
+
+\textbf{Eksempel:} Mærsk og CO$_2$: globale utslipp har svært høye transaksjonskostnader
+→ Coase-teoremet holder ikke → Paris-avtalen og CO$_2$-kvoter er nødvendige.
+
+\textbf{Søyle:} \SOne
+
+\textbf{Fallgrube:} Coase sier \textit{ikke} at forurensning er uproblematisk.
+Det sier at \textit{lave} transaksjonskostnader er tilstrekkelig for effektiv løsning.
+\end{mdframed}
+
+\subsection*{Disposisjon 6: Profittmaksimering — MR = MC}
+\begin{mdframed}
+\textbf{Definer i én setning:}
+En virksomhet maksimerer profitt ved å øke produksjonen så lenge $MR > MC$,
+og stoppe ved $MR = MC$.
+
+\textbf{Kjerneforutsetninger:}
+\begin{itemize}[noitemsep]
+    \item Virksomheten er profittmaksimerende
+    \item MR og MC er kjent og definerbare
+    \item MC er stigende i optimumsområdet
+\end{itemize}
+
+\textbf{Muligheter:}
+\begin{itemize}[noitemsep]
+    \item Universell handlingsregel for optimal atferd
+    \item Grunnlag for å evaluere avdelingers prestasjoner \STwo
+    \item Faktoretterspørsel: bruk input inntil $MRP = P_i$
+\end{itemize}
+
+\textbf{Begrensninger:}
+\begin{itemize}[noitemsep]
+    \item Ledere kjenner ikke alltid nøyaktig MR og MC i praksis
+    \item Statisk — ignorer dynamisk optimering (langsiktig strategi)
+    \item $MR = MC$ gir optimalt kvantum, ikke nødvendigvis positivt resultat
+\end{itemize}
+
+\textbf{Eksempel:} Prisøkning i innsatsvarer øker MC → kurven skifter opp →
+lavere optimalt kvantum og høyere pris til forbruker.
+
+\textbf{Søyle:} \STwo\ / \SThree
+
+\textbf{Fallgrube:} $MR = MC$ sikrer maksimalt overskudd, men ikke positivt overskudd.
+Virksomheten kan tape penger og fortsatt ha $MR = MC$ som optimal strategi.
+\end{mdframed}
+
+\subsection*{Disposisjon 7: Economies of scale vs. economies of scope}
+\begin{mdframed}
+\textbf{Definer i én setning:}
+Economies of scale: AC faller med økt volum.
+Economies of scope: billigere å produsere to produkter samlet enn separat.
+
+\textbf{Skille:}
+\begin{itemize}[noitemsep]
+    \item Scale: volumfordel for \textit{ett} produkt
+    \item Scope: synergifordel for \textit{to eller flere} produkter
+\end{itemize}
+
+\textbf{Muligheter:}
+\begin{itemize}[noitemsep]
+    \item Begrunnelse for store virksomheter og konglomerater \SOne
+    \item Grunnlag for organisasjonsstrukturvalg: del ressurser på tvers
+\end{itemize}
+
+\textbf{Begrensninger:}
+\begin{itemize}[noitemsep]
+    \item Diseconomies of scale ved for stor størrelse (byråkrati)
+    \item Diseconomies of scope (kulturkollisjoner, for kompleks ledelse)
+\end{itemize}
+
+\textbf{Eksempel:} PwC: revisjon + konsultasjon (scope — felles kunder, kompetanse).
+Amazon: AWS + e-handel (scale i skyinfrastruktur).
+
+\textbf{Søyle:} \SOne\ / \STwo
+\end{mdframed}
+
+\subsection*{Disposisjon 8: Priselastisitet og prissetting}
+\begin{mdframed}
+\textbf{Definer i én setning:}
+Priselastisitet måler prosentvis endring i etterspurt kvantum per prosent prisendring;
+avgjør om prisøkning øker eller reduserer totalinntekt.
+
+\textbf{Nøkkelregler:}
+\begin{itemize}[noitemsep]
+    \item $|\eta| > 1$ (elastisk): prisøkning → TR faller
+    \item $|\eta| < 1$ (uelastisk): prisøkning → TR øker
+    \item $|\eta| = 1$: TR er maksimert
+\end{itemize}
+
+\textbf{Determinanter:} substitutter, budsjettandel, tidshorisont.
+
+\textbf{Kobling til MR:} MR $> 0$ i elastisk område; MR $< 0$ i uelastisk område.
+Profittmaksimerer alltid der MR $\geq$ 0 (elastisk område).
+
+\textbf{Fallgrube 1:} Elastisitet varierer langs kurven — ikke konstant.\\
+\textbf{Fallgrube 2:} MR $\neq$ P (for prissettere). MR $< P$ alltid.
+
+\textbf{Søyle:} \STwo
+\end{mdframed}
+
+\subsection*{Disposisjoner 9–15: \TODO}
+\begin{mdframed}
+Disposisjoner for kjernepensum (kap. 8–17: beslutningsrettigheter, prestasjonsmåling,
+insentivstrukturer, principal-agent, Mærsk case-løsninger) legges til etter hvert som
+kapitlene godkjennes og de 15 offisielle eksamensspørsmålene er offentliggjort.
+\end{mdframed}
+
+\newpage
+
+% ============================================================
+\section{Eksamenstips}
+% ============================================================
+
+\subsection{Hva sensor ser etter for karakter 12}
+
+\begin{enumerate}
+    \item \textbf{Korrekt teoribruk}: bruk fagbegrepene presist på originalspråket, forklar på norsk
+    \item \textbf{Forutsetninger}: nevn alltid hvilke forutsetninger teorien bygger på — og når de brytes
+    \item \textbf{Begrensninger}: sensor forventer at du kan kritisere teorien du nettopp forklarte
+    \item \textbf{Søyle-kobling}: plasser alltid teorien i S1/S2/S3-rammeverket
+    \item \textbf{Konkret eksempel}: ett godt eksempel veier mer enn tre vage referanser til teori
+    \item \textbf{Case-kobling}: bruk Mærsk-casene aktivt — vis at du kan \textit{anvende} teorien
+    \item \textbf{Koblingsspørsmål}: vis at du ser sammenhengene mellom teorier (f.eks. Hayek → beslutningsrettigheter → insentivdesign)
+\end{enumerate}
+
+\subsection{Typiske fallgruber per tema}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{p{4cm}p{9.5cm}}
+\toprule
+\textbf{Tema} & \textbf{Typisk fallgrube} \\
+\midrule
+Sunk cost & Forveksle med fixed cost. FC er fremtidig og kan unngås; sunk cost er fortid. \\
+Opportunity cost & Kun telle eksplisitte kostnader. Husk: implisitte kostnader er like reelle. \\
+Coase-teoremet & Si at forurensning er uproblematisk. Coase gjelder kun ved \textit{lave} transaksjonskostnader. \\
+Komparativt fortrinn & Handle om absolutt produktivitet. Nei — det handler om \textit{alternativkostnader}. \\
+Priselastisitet & Si at kurven har én fast elastisitet. Elastisiteten varierer langs kurven. \\
+MR = MC & Tro at $MR = MC$ betyr positivt overskudd. Det gir kun maksimalt (mulig negativt) resultat. \\
+Specific knowledge & Bruke det synonymt med «kompetanse». Spesifikt: bundet til kontekst, tid og sted — dyr å overføre. \\
+\bottomrule
+\end{tabular}
+\caption{Typiske fallgruber}
+\end{table}
+
+\subsection{Vanlige koblingsspørsmål}
+
+\begin{itemize}
+    \item ``Forklar sammenhengen mellom Hayeks kunnskapsargument og beslutningsrettigheter''\\
+          \textit{Svar: Spesifikk kunnskap er lokal → desentraliser beslutningsrettigheter dit kunnskapen er (S1)}
+    \item ``Hvorfor eksisterer virksomheter?'' \\
+          \textit{Svar: Transaksjonskostnader (Williamson) — hierarki billigere enn marked når søk/forhandling/håndhevelse er kostbart}
+    \item ``Hva er sammenhengen mellom risikoaversjon og kompensasjonsdesign?''\\
+          \textit{Svar: Risikoaverse ansatte foretrekker fastlønn; variabel lønn krever risikopremie (S3)}
+    \item ``Beskriv det organisatoriske deadweight loss-begrepet'' \\
+          \textit{Svar: Feil insentivdesign → atferd som ikke skaper verdi → tap analogt med markedets deadweight loss}
+\end{itemize}
+
+\end{document}

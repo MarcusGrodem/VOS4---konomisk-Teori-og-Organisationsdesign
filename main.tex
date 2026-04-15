@@ -1,0 +1,111 @@
+% ============================================================
+% VØS 4 – Eksamensnotater (Hovedfil)
+% Kompiler med: pdflatex main.tex
+% ============================================================
+
+\documentclass[11pt, a4paper]{article}
+
+% --- Encoding og språk ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[norsk]{babel}
+
+% --- Matematikk ---
+\usepackage{amsmath, amssymb}
+
+% --- Tabeller ---
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+
+% --- Layout ---
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{parskip}
+
+% --- Farger og bokser ---
+\usepackage{xcolor}
+\usepackage{mdframed}
+
+% --- Lenker ---
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+\geometry{margin=2.5cm}
+
+% ============================================================
+% Søyle-fargekoder (brukes i alle notatfiler)
+% S1 = blå  (Beslutningsrettigheter)
+% S2 = grønn (Prestasjonsmåling)
+% S3 = rød   (Insentivstrukturer)
+% ============================================================
+\definecolor{s1color}{RGB}{0,102,204}
+\definecolor{s2color}{RGB}{0,153,76}
+\definecolor{s3color}{RGB}{204,0,0}
+\definecolor{warningcolor}{RGB}{180,90,0}
+
+\newcommand{\SOne}{\textcolor{s1color}{\textbf{[S1]}}}
+\newcommand{\STwo}{\textcolor{s2color}{\textbf{[S2]}}}
+\newcommand{\SThree}{\textcolor{s3color}{\textbf{[S3]}}}
+\newcommand{\TODO}{\textcolor{warningcolor}{\textbf{[MANGLER]}}}
+
+% ============================================================
+% Tittel
+% ============================================================
+\title{VØS 4 – Eksamensnotater\\
+\large Brickley, Smith \& Zimmerman\\
+\normalsize Managerial Economics and Organizational Architecture, 7. utg.}
+\author{CBS — Forår 2026}
+\date{}
+
+% ============================================================
+\begin{document}
+% ============================================================
+
+\maketitle
+\tableofcontents
+\newpage
+
+% ------------------------------------------------------------
+% Del 1: Bakgrunnsteori (Kap. 2–6)
+% ------------------------------------------------------------
+\part{Bakgrunnsteori: Mikroøkonomisk fundament}
+
+\input{notes/kap_02}
+\newpage
+
+\input{notes/kap_03}
+\newpage
+
+\input{notes/kap_04}
+\newpage
+
+\input{notes/kap_05}
+\newpage
+
+% Kap. 6 legges til når notater er godkjent:
+% \input{notes/kap_06}
+
+% ------------------------------------------------------------
+% Del 2: Organisasjonsøkonomi (Kap. 8–17) — legges til løpende
+% ------------------------------------------------------------
+\part{Organisasjonsøkonomi: Kjernepensum}
+
+\section*{Gjenstår}
+Notater for kap.\ 1, 6, 8–17 legges til etter hvert som de godkjennes av Reviewer Agent.
+
+% \input{notes/kap_08}
+% \input{notes/kap_09}
+% \input{notes/kap_10}
+% \input{notes/kap_11}
+% \input{notes/kap_12}
+% \input{notes/kap_14}
+% \input{notes/kap_15}
+% \input{notes/kap_16}
+% \input{notes/kap_17}
+
+\end{document}
